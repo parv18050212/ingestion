@@ -1,0 +1,36 @@
+# DeepSeek-OCR Ingestion Pipeline Requirements
+# Optimized for A100 GPU
+
+# Core Dependencies
+torch>=2.6.0
+transformers>=4.46.3
+accelerate>=0.27.0
+bitsandbytes>=0.45.0
+
+# Flash Attention (for faster inference)
+flash-attn>=2.7.3
+
+# PDF Processing
+pymupdf>=1.23.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Text Processing
+langchain-text-splitters
+
+# Database
+supabase
+
+# Google Gemini (for embeddings)
+google-generativeai
+
+# Environment
+python-dotenv
+
+# Google Cloud Storage (for PDF upload/download)
+google-cloud-storage>=2.10.0
+
+# Optional but recommended
+safetensors>=0.4.0
+sentencepiece>=0.1.99
